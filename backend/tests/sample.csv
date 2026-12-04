@@ -1,0 +1,8 @@
+asset_tag,serial_number,device_type,manufacturer,model,status,assigned_to,country,purchase_date,warranty_end,cost
+T-1,SER-A,laptop,HP Inc,EliteBook 840 G10,IN USE,Ann Lee,DE,2022-01-10,2025-01-10,1200
+T-2,SER-B,laptop,lenovo,ThinkPad T14,In Stock,,U.K.,15/03/2023,2026-03-15,1000
+T-3,SER-C,phone,Apple,iPhone 15,Retired,Bob Ray,United States of America,2021-05-01,2020-01-01,900
+T-4,,monitor,Dell Inc.,U2723,In Use,,Spain,2022-02-02,2025-02-02,-300
+T-5,SER-D,laptop,HP,EliteBook 840 G10,assigned,Cy Lo,France,2022-03-03,2025-03-03,
+T-6,SER-D,tablet,Samsung,Tab S9,In Repair,Di Wu,Canada,2023-04-04,2026-04-04,700
+T-7,SER-E,laptop,Dell,Latitude,In Use,Ed Fox,Atlantis,2023-04-04,2026-04-04,700
