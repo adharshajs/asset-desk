@@ -167,10 +167,10 @@ Error codes: 404 not found, 422 invalid input, 409 suggestion already decided or
 
 I used **Claude (Anthropic)** to help build this project:
 
-- Claude generated the first version of the code: the FastAPI backend, the React front end, the Docker setup, the tests and the first README draft.
-- I analysed the dataset with Claude's help to find the planted problems (spelling variants, date formats, duplicate and missing serials, warranty dates, costs).
-- I ran the project myself, tested the features by hand, and fixed a Docker/folder problem while running it on Windows.
-- I read through the code and I can explain how each part works.
+Claude helped generate the initial FastAPI backend, React frontend, Docker configuration, automated tests, and README draft.
+I used Claude's assistance to analyse the dataset and identify planted issues, including spelling variations, date formats, duplicate and missing serial numbers, warranty dates, and cost inconsistencies.
+I ran the application myself, tested its features manually, and resolved Docker and folder configuration issues on Windows.
+I reviewed the code and made sure I understood how the different components work so I could explain the implementation.
 
 **The product itself:** the AI assistant runs in mock mode by default. In real mode it calls Google Gemini through its API, and its output is validated and approved by a person before any record changes.
 
