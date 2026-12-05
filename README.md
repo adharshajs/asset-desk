@@ -156,12 +156,12 @@ Error codes: 404 not found, 422 invalid input, 409 suggestion already decided or
 
 | Part | Time |
 |---|---|
-| Backend API and tests | 4 h |
-| Front end | 2 h |
+| Backend API and tests | 2 h |
+| Front end | 1.5 h |
 | Docker / Compose | 0.5 h |
-| AI assistant | 2 h |
+| AI assistant | 1.5 h |
 | README and git history | 0.5 h |
-| **Total** | **9 h** |
+| **Total** | **6 h** |
 
 ## Where I used AI tools
 
