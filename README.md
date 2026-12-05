@@ -175,3 +175,17 @@ I used **Claude (Anthropic)** to help build this project:
 **The product itself:** the AI assistant runs in mock mode by default. In real mode it calls Google Gemini through its API, and its output is validated and approved by a person before any record changes.
 
 **Stretch goal chosen:** a GitHub Actions pipeline (`.github/workflows/ci.yml`) that runs the backend tests and builds the front end on every push.
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Devices
+![Devices](screenshots/devices.png)
+
+### AI Review
+![AI Review](screenshots/ai-review.png)
+
+### API Documentation
+![API Documentation](screenshots/api-docs.png)
